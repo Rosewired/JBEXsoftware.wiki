@@ -17,7 +17,7 @@ This software is intended to be used as an exciting and educational supplement t
 Currently, JBEXsoftware is considering four templates for the layout of the game, any number of which will be used:
 
 **Snowman Race**
-
+The idea behind this game is to guess a word, one letter at a time, before a snowman can be completed. While the game itself is very similar to hangman in play style, the overall concept has been altered to appeal to a younger audience and maintain a level of innocence. Players will be met with a blank, snowy scene that will fill up with the form of a snowman as incorrect guesses are made (7 total). The student will make guesses by clicking on a blank spot in the word and entering their guess using the keyboard. If the guess is correct, the letter will stay. If it is incorrect, the letter will be added to a field of incorrect letters, and a feature will be added to the snowman. To simplify the game for younger individuals, a hint will be added above the hidden word, describing the word while not giving it away. For even younger students, some letters of the word will be pre-filled. This game is intended to have 3 rounds before the final score is calculated.
 
 **Guess the Word**
 
