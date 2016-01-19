@@ -20,7 +20,7 @@ Currently, JBEXsoftware is considering four templates for the layout of the game
 The idea behind this game is to guess a word, one letter at a time, before a snowman can be completed. While the game itself is very similar to hangman in play style, the overall concept has been altered to appeal to a younger audience and maintain a level of innocence. Players will be met with a blank, snowy scene that will fill up with the form of a snowman as incorrect guesses are made (7 total). The student will make guesses by clicking on a blank spot in the word and entering their guess using the keyboard. If the guess is correct, the letter will stay. If it is incorrect, the letter will be added to a field of incorrect letters, and a feature will be added to the snowman. To simplify the game for younger individuals, a hint will be added above the hidden word, describing the word while not giving it away. For even younger students, some letters of the word will be pre-filled. This game is intended to have 3 rounds before the final score is calculated.
 
 **Guess the Word**
-
+Similar to the popular game "4 Pictures 1 Word", this game features a grid of four pictures with some quality linking them together. The student must determine what these games have in common, and then type that word into a textbox before pressing enter to submit their answer. To help students who may be struggling to guess a word, a hint will be provided below the submit button after 2 incorrect guesses. This game will have 5 rounds before the final score is calculated.
 
 **Describe the Scene**
 
