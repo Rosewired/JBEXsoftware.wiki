@@ -23,7 +23,7 @@ The idea behind this game is to guess a word, one letter at a time, before a sno
 Similar to the popular game "4 Pictures 1 Word", this game features a grid of four pictures with some quality linking them together. The student must determine what these games have in common, and then type that word into a textbox before pressing enter to submit their answer. To help students who may be struggling to guess a word, a hint will be provided below the submit button after 2 incorrect guesses. This game will have 5 rounds before the final score is calculated.
 
 **Describe the Scene**
-
+The idea behind  this game is helping another student finish a story describing something they saw. The interface features a student to the bottom of the screen, with the interactive elements of the game taking place in a thought bubble belonging to the animated student. The top half of the thought bubble is dominated by an image of the scene being described, featuring simple images and fun activities. Below is a short description of the scene with certain words missing. A student may select any number of blanks using the mouse, and then, using they keyboard, type in the correct word to finish the description. If the word is incorrect, the spot will become blank once more, and the student will be informed that their guess was incorrect. If the word is correct, however, the word stays, advancing progress towards a completed story. Similar to the previous game, a hint will be displayed after 2 incorrect guesses to help encourage the student. Due to the complexity and length of this game, only 1 round is planned at this time.
 
 **Bubble Pop**
 
