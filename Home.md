@@ -12,6 +12,22 @@ JBEXsoftware consists of four Westminster College students:
 ## Our Current Project
 Currently, JBEXsoftware is developing a spelling competency game for the Mad River School District.
 ### Concept
+This software is intended to be used as an exciting and educational supplement to classroom learning. It is our aspiration to create a game, or set of games, that is desirable to elementary aged students, specifically those from 1st to 5th grade. The game will feature a wide variety of suitable vocabulary words with varying difficulty to reflect student education level.
+
+Currently, JBEXsoftware is considering four templates for the layout of the game, any number of which will be used:
+
+**Snowman Race**
+
+
+**Guess the Word**
+
+
+**Describe the Scene**
+
+
+**Bubble Pop**
+
+
 ### Usage
 Besides the game(s) itself, the software will also feature several different tools for the intended users: students and teachers.
 Students are to have access to a variety of tracking resources, enabling them to keep watch of their progress and observe growth. 
